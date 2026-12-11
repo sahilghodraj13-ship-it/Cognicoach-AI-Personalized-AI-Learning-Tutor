@@ -1,10 +1,12 @@
 # CogniCoach — AI Personalized Learning Coach (Android)
 
+[![Download Latest APK](https://img.shields.io/badge/Download-CogniCoach%20APK-2563EB?style=for-the-badge&logo=android)](https://github.com/sahilghodraj13-ship-it/Cognicoach-AI-Personalized-AI-Learning-Tutor/releases/latest/download/CogniCoach-debug.apk)
+
 CogniCoach is an adaptive Android learning coach built with Kotlin and Jetpack Compose for Grades 9–12 Science students (starting with Maharashtra State Board MSBSHSE and extensible to other curricula, subjects, languages, and regions).
 
 ## Download Android APK
 
-Download the latest APK directly from [GitHub Releases](https://github.com/sahilghodraj13-ship-it/Cognicoach-AI-Personalized-AI-Learning-Tutor/releases/latest) (built automatically by GitHub Actions — no Google Play fee required).
+Tap the blue button above or open **[Releases](https://github.com/sahilghodraj13-ship-it/Cognicoach-AI-Personalized-AI-Learning-Tutor/releases/latest)** (built automatically via [GitHub Actions](https://github.com/sahilghodraj13-ship-it/Cognicoach-AI-Personalized-AI-Learning-Tutor/actions) — no Google Play fee required).
 
 1. Download `CogniCoach-debug.apk` on your Android phone.
 2. Tap the file and allow **Install unknown apps** if prompted.
